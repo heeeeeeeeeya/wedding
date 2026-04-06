@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#f5f1e6" />
+    <title>김기표 ♥ 이세희 결혼합니다</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;700&family=Nanum+Myeongjo:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="hero">
+        <div class="hero__photo">
+          <img
+            src="./images/heros.jpg"
+            alt="김기표와 이세희의 메인 사진"
+            onerror="this.style.display='none'; this.parentElement.classList.add('is-empty');"
+          />
+          <div class="hero__placeholder">
+            <span>메인 사진을 넣어주세요</span>
+            <small>images/hero.jpg</small>
+          </div>
+        </div>
+
+        <div class="hero__title">
+          <p class="hero__intro">우리 결혼합니다</p>
+          <h1 class="hero__names">
+            <span>김기표</span>
+            <span class="hero__amp">&amp;</span>
+            <span>이세희</span>
+          </h1>
+        </div>
+      </section>
+
+      <section class="message">
+        <p>
+          저희 두 사람의 뜻에 따라 양가 가족만 모시고<br />
+          간소하게 식을 올리게 되었습니다.<br />
+          많은 분들을 초대하지 못하는 점<br />
+          깊은 양해를 구합니다.
+        </p>
+        <p>
+          멀리서라도 저희의 새출발을 응원해 주신다면,<br />
+          그 소중한 마음 오래 감사하며 간직하겠습니다.
+        </p>
+      </section>
+
+      <section class="family">
+        <div class="family__row">
+          <span class="family__parents">김유섭 &middot; 김옥희</span>
+          <span class="family__rel">의 차남</span>
+          <span class="family__child">김기표</span>
+        </div>
+        <div class="family__row">
+          <span class="family__parents">이상현 &middot; 한은수</span>
+          <span class="family__rel">의 장녀</span>
+          <span class="family__child">이세희</span>
+        </div>
+      </section>
+
+      <section class="event">
+        <div class="event__date">
+          <span class="event__year">2026</span>
+          <div class="event__main">
+            <span class="event__month">04</span>
+            <span class="event__sep">/</span>
+            <span class="event__day">24</span>
+          </div>
+          <span class="event__weekday">FRIDAY</span>
+        </div>
+        <div class="event__venue">
+          <p class="event__venue-name">JW 메리어트 호텔 서울</p>
+          <p class="event__venue-hall">더 마고 그릴</p>
+          <p class="event__venue-addr">서울시 서초구 신반포로 176</p>
+        </div>
+      </section>
+
+      <section class="gallery">
+        <div class="section-head">
+          <span class="section-head__sub">GALLERY</span>
+          <h2 class="section-head__title">우리의 순간</h2>
+        </div>
+
+        <div class="carousel" id="carousel" data-count="14">
+          <div class="carousel__track" id="carouselTrack"></div>
+          <div class="carousel__dots" id="carouselDots"></div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+      <button class="lightbox__close" id="lightboxClose" type="button" aria-label="닫기">&times;</button>
+      <button class="lightbox__nav lightbox__nav--prev" id="lightboxPrev" type="button" aria-label="이전">&#10094;</button>
+      <img class="lightbox__img" id="lightboxImg" src="" alt="" />
+      <button class="lightbox__nav lightbox__nav--next" id="lightboxNext" type="button" aria-label="다음">&#10095;</button>
+    </div>
+
+    <script src="./gallery.js"></script>
+  </body>
+</html>
